@@ -1,0 +1,188 @@
+\begin{thebibliography}{}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\href{#1}{#1}}
+\providecommand{\dodoi}[1]{doi:~\href{http://doi.org/#1}{\nolinkurl{#1}}}
+\providecommand{\doeprint}[1]{\href{http://ascl.net/#1}{\nolinkurl{http://ascl.net/#1}}}
+\providecommand{\doarXiv}[1]{\href{https://arxiv.org/abs/#1}{\nolinkurl{https://arxiv.org/abs/#1}}}
+
+\bibitem[{{Gent} {et~al.}(2025){Gent}, {Mac Low}, {Korpi-Lagg}, {Puro}, \&
+  {Reinhardt}}]{GMKTR25}
+{Gent}, F.~A., {Mac Low}, M.-M., {Korpi-Lagg}, M.~J., {Puro}, T., \&
+  {Reinhardt}, M. 2025, arXiv e-prints, arXiv:2512.17885,
+  \dodoi{10.48550/arXiv.2512.17885}
+
+\bibitem[{Qazi {et~al.}(2025-09-11)Qazi, Shukurov, Tharakkal, \& Gent}]{QSTG25}
+Qazi, Y., Shukurov, A., Tharakkal, D., \& Gent, F.~A. 2025-09-11, Geophysical
+  and astrophysical fluid dynamics.
+
+\bibitem[{{Qazi} {et~al.}(2025){Qazi}, {Shukurov}, {Tharakkal}, {Gent}, \&
+  {Bendre}}]{Qazi25}
+{Qazi}, Y., {Shukurov}, A., {Tharakkal}, D., {Gent}, F.~A., \& {Bendre}, A.~B.
+2025, \mnras, 540, 532, \dodoi{10.1093/mnras/staf766}
+
+\bibitem[{{Whitworth} {et~al.}(2025){Whitworth}, {Srinivasan}, {Pudritz}, {Mac
+  Low}, {Eadie}, {Palau}, {Soler}, {Smith}, {Pattle}, {Robinson}, {Pillsworth},
+  {Wadsley}, {Brucy}, {Lebreuilly}, {Hennebelle}, {Girichidis}, {Gent},
+  {Marin}, {S{\'a}nchez Valido}, {Camacho}, {Klessen}, \&
+  {V{\'a}zquez-Semadeni}}]{Whitworth24}
+{Whitworth}, D.~J., {Srinivasan}, S., {Pudritz}, R.~E., {et~al.} 2025, \mnras,
+  540, 2762, \dodoi{10.1093/mnras/staf901}
+
+\bibitem[{{Korpi-Lagg} {et~al.}(2024){Korpi-Lagg}, {Mac Low}, \&
+  {Gent}}]{KLMLG24}
+{Korpi-Lagg}, M.~J., {Mac Low}, M.-M., \& {Gent}, F.~A. 2024, Living Reviews in
+  Computational Astrophysics, 10, 3, \dodoi{10.1007/s41115-024-00021-9}
+
+\bibitem[{{Gent} {et~al.}(2024){Gent}, {Mac Low}, \& {Korpi-Lagg}}]{GMK24}
+{Gent}, F.~A., {Mac Low}, M.-M., \& {Korpi-Lagg}, M.~J. 2024, \apj, 961, 7,
+  \dodoi{10.3847/1538-4357/ad0da0}
+
+\bibitem[{{Kirchschlager} {et~al.}(2024){Kirchschlager}, {Mattsson}, \&
+  {Gent}}]{KMG24}
+{Kirchschlager}, F., {Mattsson}, L., \& {Gent}, F.~A.  2024, Nature Communications, 15, 1841, \dodoi{10.1038/s41467-024-45962-0}
+
+\bibitem[{{Qazi} {et~al.}(2024){Qazi}, {Shukurov}, {Tharakkal}, {Gent}, \&
+  {Bendre}}]{Qazi24}
+{Qazi}, Y., {Shukurov}, A., {Tharakkal}, D., {Gent}, F.~A., \& {Bendre}, A.~B.
+  2024, \mnras, 527, 7994, \dodoi{10.1093/mnras/stad3684}
+
+\bibitem[{{Gent} {et~al.}(2023){Gent}, {Mac Low}, {Korpi-Lagg}, \&
+  {Singh}}]{GMKS22}
+{Gent}, F.~A., {Mac Low}, M.-M., {Korpi-Lagg}, M.~J., \& {Singh}, N.~K. 2023,
+  \apj, 943, 176, \dodoi{10.3847/1538-4357/acac20}
+
+\bibitem[{{Tharakkal} {et~al.}(2023{\natexlab{a}}){Tharakkal}, {Shukurov},
+  {Gent}, {Sarson}, \& {Snodin}}]{Th23a}
+{Tharakkal}, D., {Shukurov}, A., {Gent}, F.~A., {Sarson}, G.~R., \& {Snodin},
+  A. 2023{\natexlab{a}}, \mnras, 525, 2972, \dodoi{10.1093/mnras/stad2475}
+
+\bibitem[{{Tharakkal} {et~al.}(2023{\natexlab{b}}){Tharakkal}, {Shukurov},
+  {Gent}, {Sarson}, {Snodin}, \& {Rodrigues}}]{Th23b}
+{Tharakkal}, D., {Shukurov}, A., {Gent}, F.~A., {et~al.} 2023{\natexlab{b}},
+  \mnras, 525, 5597, \dodoi{10.1093/mnras/stad2610}
+
+\bibitem[{{Warnecke} {et~al.}(2023){Warnecke}, {Korpi-Lagg}, {Gent}, \&
+  {Rheinhardt}}]{NatAs23}
+{Warnecke}, J., {Korpi-Lagg}, M.~J., {Gent}, F.~A., \& {Rheinhardt}, M. 2023,
+  Nature Astronomy, 7, 662, \dodoi{10.1038/s41550-023-01975-1}
+
+\bibitem[{{Hollins} {et~al.}(2022){Hollins}, {Sarson}, {Evirgen}, {Shukurov},
+  {Fletcher}, \& {Gent}}]{HSSFG18}
+{Hollins}, J.~F., {Sarson}, G.~R., {Evirgen}, C.~C., {et~al.} 2022, Geophysical
+  and Astrophysical Fluid Dynamics, 116, 261,
+  \dodoi{10.1080/03091929.2022.2032022}
+
+\bibitem[{{Kirchschlager} {et~al.}(2022){Kirchschlager}, {Mattsson}, \&
+  {Gent}}]{KMG21}
+{Kirchschlager}, F., {Mattsson}, L., \& {Gent}, F.~A. 2022, \mnras, 509, 3218,
+  \dodoi{10.1093/mnras/stab3059}
+
+\bibitem[{{Gent} {et~al.}(2021){Gent}, {Mac Low}, {K{\"a}pyl{\"a}}, \&
+  {Singh}}]{GMKS21}
+{Gent}, F.~A., {Mac Low}, M.-M., {K{\"a}pyl{\"a}}, M.~J., \& {Singh}, N.~K.
+  2021, \apjl, 910, L15, \dodoi{10.3847/2041-8213/abed59}
+
+\bibitem[{{Pencil Code Collaboration} {et~al.}(2021){Pencil Code
+  Collaboration}, {Brandenburg}, {Johansen}, {Bourdin}, {Dobler}, {Lyra},
+  {Rheinhardt}, {Bingert}, {Haugen}, {Mee}, {Gent}, {Babkovskaia}, {Yang},
+  {Heinemann}, {Dintrans}, {Mitra}, {Candelaresi}, {Warnecke},
+  {K{\"a}pyl{\"a}}, {Schreiber}, {Chatterjee}, {K{\"a}pyl{\"a}}, {Li},
+  {Kr{\"u}ger}, {Aarnes}, {Sarson}, {Oishi}, {Schober}, {Plasson}, {Sandin},
+  {Karchniwy}, {Rodrigues}, {Hubbard}, {Guerrero}, {Snodin}, {Losada},
+  {Pekkil{\"a}}, \& {Qian}}]{Pencil-JOSS}
+{Pencil Code Collaboration}, {Brandenburg}, A., {Johansen}, A., {et~al.} 2021,
+  The Journal of Open Source Software, 6, 2807, \dodoi{10.21105/joss.02807}
+
+\bibitem[{{Warnecke} {et~al.}(2021){Warnecke}, {Rheinhardt}, {Viviani}, {Gent},
+  {Tuomisto}, \& {K{\"a}pyl{\"a}}}]{W21}
+{Warnecke}, J., {Rheinhardt}, M., {Viviani}, M., {et~al.} 2021, \apjl, 919,
+  L13, \dodoi{10.3847/2041-8213/ac1db5}
+
+\bibitem[{{Brandenburg} {et~al.}(2020){Brandenburg}, {Candelaresi}, \&
+  {Gent}}]{BCG20}
+{Brandenburg}, A., {Candelaresi}, S., \& {Gent}, F.~A. 2020, Geophysical and
+  Astrophysical Fluid Dynamics, 114, 1, \dodoi{10.1080/03091929.2019.1677015}
+
+\bibitem[{{K{\"a}pyl{\"a}} {et~al.}(2020){K{\"a}pyl{\"a}}, {Gent}, {Olspert},
+  {K{\"a}pyl{\"a}}, \& {Brandenburg}}]{KGOKB18}
+{K{\"a}pyl{\"a}}, P.~J., {Gent}, F.~A., {Olspert}, N., {K{\"a}pyl{\"a}}, M.~J.,
+  \& {Brandenburg}, A. 2020, Geophysical and Astrophysical Fluid Dynamics, 114,
+  8, \dodoi{10.1080/03091929.2019.1571586}
+
+\bibitem[{{Gent} {et~al.}(2020){Gent}, {Mac Low}, {K{\"a}pyl{\"a}}, {Sarson},
+  \& {Hollins}}]{GMKSH20}
+{Gent}, F.~A., {Mac Low}, M.-M., {K{\"a}pyl{\"a}}, M.~J., {Sarson}, G.~R., \&
+  {Hollins}, J.~F. 2020, Geophysical and Astrophysical Fluid Dynamics, 114, 77,
+  \dodoi{10.1080/03091929.2019.1634705}
+
+\bibitem[{{Evirgen} {et~al.}(2019){Evirgen}, {Gent}, {Shukurov}, {Fletcher}, \&
+  {Bushby}}]{EGSFB19}
+{Evirgen}, C.~C., {Gent}, F.~A., {Shukurov}, A., {Fletcher}, A., \& {Bushby},
+  P.~J. 2019, \mnras, 488, 5065, \dodoi{10.1093/mnras/stz2084}
+
+\bibitem[{{Gent} {et~al.}(2019){Gent}, {Snow}, {Fedun}, \&
+  {Erd{\'e}lyi}}]{GSFE19}
+{Gent}, F.~A., {Snow}, B., {Fedun}, V., \& {Erd{\'e}lyi}, R. 2019, \mnras, 489,
+  28, \dodoi{10.1093/mnras/stz2066}
+
+\bibitem[{{Mattsson} {et~al.}(2019){Mattsson}, {Bhatnagar}, {Gent}, \&
+  {Villarroel}}]{Mattsson18a}
+{Mattsson}, L., {Bhatnagar}, A., {Gent}, F.~A., \& {Villarroel}, B. 2019,
+  \mnras, 483, 5623, \dodoi{10.1093/mnras/sty3369}
+
+\bibitem[{{Snow} {et~al.}(2018){Snow}, {Fedun}, {Gent}, {Verth}, \&
+  {Erd{\'e}lyi}}]{SFGVE18}
+{Snow}, B., {Fedun}, V., {Gent}, F.~A., {Verth}, G., \& {Erd{\'e}lyi}, R. 2018,
+  \apj, 857, 125, \dodoi{10.3847/1538-4357/aab7f7}
+
+\bibitem[{{V{\"a}is{\"a}l{\"a}} {et~al.}(2018){V{\"a}is{\"a}l{\"a}}, {Gent},
+  {Juvela}, \& {K{\"a}pyl{\"a}}}]{VGJK18}
+{V{\"a}is{\"a}l{\"a}}, M.~S., {Gent}, F.~A., {Juvela}, M., \& {K{\"a}pyl{\"a}},
+  M.~J. 2018, \aap, 614, A101, \dodoi{10.1051/0004-6361/201730825}
+
+\bibitem[{{K{\"a}pyl{\"a}} {et~al.}(2018){K{\"a}pyl{\"a}}, {Gent},
+  {V{\"a}is{\"a}l{\"a}}, \& {Sarson}}]{KGVS18}
+{K{\"a}pyl{\"a}}, M.~J., {Gent}, F.~A., {V{\"a}is{\"a}l{\"a}}, M.~S., \&
+  {Sarson}, G.~R. 2018, \aap, 611, A15, \dodoi{10.1051/0004-6361/201731228}
+
+\bibitem[{{Evirgen} {et~al.}(2017){Evirgen}, {Gent}, {Shukurov}, {Fletcher}, \&
+  {Bushby}}]{EGSFB17a}
+{Evirgen}, C.~C., {Gent}, F.~A., {Shukurov}, A., {Fletcher}, A., \& {Bushby},
+  P. 2017, \mnras, 464, L105, \dodoi{10.1093/mnrasl/slw196}
+
+\bibitem[{{Hollins} {et~al.}(2017){Hollins}, {Sarson}, {Shukurov}, {Fletcher},
+  \& {Gent}}]{HSSFG17}
+{Hollins}, J.~F., {Sarson}, G.~R., {Shukurov}, A., {Fletcher}, A., \& {Gent},
+  F.~A. 2017, \apj, 850, 4, \dodoi{10.3847/1538-4357/aa93e7}
+
+\bibitem[{{Gent} {et~al.}(2017){Gent}, {K{\"a}pyl{\"a}}, \& {Warnecke}}]{GKW17}
+{Gent}, F.~A., {K{\"a}pyl{\"a}}, M.~J., \& {Warnecke}, J. 2017, Astronomische
+  Nachrichten, 338, 885, \dodoi{10.1002/asna.201713406}
+
+\bibitem[{{Gent} {et~al.}(2014){Gent}, {Fedun}, \& {Erd{\'e}lyi}}]{GFE14}
+{Gent}, F.~A., {Fedun}, V., \& {Erd{\'e}lyi}, R. 2014, \apj, 789, 42,
+  \dodoi{10.1088/0004-637X/789/1/42}
+
+\bibitem[{{Gent} {et~al.}(2013{\natexlab{a}}){Gent}, {Fedun}, {Mumford}, \&
+  {Erd{\'e}lyi}}]{GFME13}
+{Gent}, F.~A., {Fedun}, V., {Mumford}, S.~J., \& {Erd{\'e}lyi}, R.
+  2013{\natexlab{a}}, \mnras, 435, 689, \dodoi{10.1093/mnras/stt1328}
+
+\bibitem[{{Gent} {et~al.}(2013{\natexlab{b}}){Gent}, {Shukurov}, {Fletcher},
+  {Sarson}, \& {Mantere}}]{Gent:2013b}
+{Gent}, F.~A., {Shukurov}, A., {Fletcher}, A., {Sarson}, G.~R., \& {Mantere},
+  M.~J. 2013{\natexlab{b}}, \mnras, 432, 1396, \dodoi{10.1093/mnras/stt560}
+
+\bibitem[{{Gent} {et~al.}(2013{\natexlab{c}}){Gent}, {Shukurov}, {Sarson},
+  {Fletcher}, \& {Mantere}}]{Gent:2013a}
+{Gent}, F.~A., {Shukurov}, A., {Sarson}, G.~R., {Fletcher}, A., \& {Mantere},
+  M.~J. 2013{\natexlab{c}}, \mnras, 430, L40, \dodoi{10.1093/mnrasl/sls042}
+
+\bibitem[{Gent(2012)}]{Gent:2012}
+Gent, F.~A. 2012, PhD thesis, Newcastle University School of Mathematics and
+  Statistics
+
+\bibitem[{{Gent}(2012)}]{2012SSRv}
+{Gent}, F.~A. 2012, \ssr, 166, 281, \dodoi{10.1007/s11214-011-9781-0}
+
+\end{thebibliography}

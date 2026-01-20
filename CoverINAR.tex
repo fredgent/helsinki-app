@@ -1,0 +1,132 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Stefano Cover Letter
+% LaTeX Template
+% Version 2.0 (February 14, 2023)
+%
+% This template originates from:
+% https://www.LaTeXTemplates.com
+%
+% Authors:
+% Vel (vel@latextemplates.com)
+% Stefano (https://www.kindoblue.nl)
+%
+% License:
+% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[
+	%letterpaper, % Uncomment for US letter paper size
+	parskip=half, % Vertical whitespace between paragraphs
+	%foldmarks=hp, % Uncomment to remove fold marks on the left side of the first page
+	enlargefirstpage=true, % Allow more text on the first page
+]{scrlttr2} % Use the KOMA-Script letter class
+
+\usepackage{fontsize} % Allows changing the default font size to an arbitrary value
+\changefontsize[17pt]{12.5pt} % Change the default font size and baselineskip
+\usepackage{anyfontsize} % Allows font sizes at arbitrary values
+
+\setlength{\parindent}{0pt} % Paragraph indentation
+
+%\pagestyle{empty} % Uncomment this for no footer on the second and onwards pages
+
+%----------------------------------------------------------------------------------------
+%	FONTS
+%----------------------------------------------------------------------------------------
+
+\usepackage[utf8]{inputenc} % Required for inputting international characters
+\usepackage[T1]{fontenc} % Output font encoding for international characters
+
+\usepackage{ebgaramond} % Use the EB Garamond font as the main serif font
+\usepackage{lato} % Use the Lato font as the sans font
+
+\usepackage[letterspace=50]{microtype} % Required for changing letter spacing
+
+\usepackage{fontawesome5} % Allows the use of Font Awesome icons
+
+%----------------------------------------------------------------------------------------
+%	COVER LETTER INFORMATION
+%----------------------------------------------------------------------------------------
+
+\setkomavar{fromname}{Dr. Frederick A. Gent} % Your name
+\setkomavar{signature}{Dr. Frederick A. Gent} % Your name as you want it to appear in the signature
+
+\newkomavar{subtitle}\setkomavar{subtitle}{} % Set the subtitle line for the first page header, leave empty for no subtitle
+
+\setkomavar{fromaddress}{Gustav Pauligin katu 14 G17\\ Helsinki 00990} % Your address or location
+\setkomavar{fromphone}{+358 41 3122 436} % Your phone number
+\setkomavar{fromemail}{fred.gent.ncl@gmail.com} % Your email address
+
+\setkomavar{place}{} % A city or country that's output before the date automatically, add your location here if you want this
+\setkomavar{date}{\today} % Date output above the letter, use \today for today's date or leave this empty for no date
+
+\setkomavar{subject}{Cover Letter for Postdoctoral Researcher, INAR} % Bold text above the letter specifying what it's for, useful for specifying the job you are applying for. Leave this empty for no subject.
+
+% These are not used in this document, uncomment them if you would like to use them and output their values with e.g.: \usekomavar{fromurl}
+%\setkomavar{fromfax}{+1 (123) 456 7890} % Your fax number
+%\setkomavar{fromurl}{https://www.LaTeXTemplates.com} % Your personal website
+
+%------------------------------------------------
+
+\setkomavar{firsthead}{ % Style the first page header
+	\centering\scshape % Text position and styling
+	{\huge\textls{\usekomavar{fromname}}}\\[4pt] % Your name
+	{\large\usekomavar{subtitle}} % Subtitle
+}
+
+\setplength{firstheadvpos}{0.045\paperheight} % Vertical position of the header on the first page
+
+%------------------------------------------------
+
+\setkomavar{firstfoot}{ % Style the first page footer
+	\centering\scshape\lsstyle% Text position and styling
+	{\renewcommand{\\}{~{\large\textperiodcentered}~}\usekomavar{fromaddress}}\\ % Output the from address where separate lines are replaced with bullet points
+	{\small{\footnotesize\faEnvelope}\hspace{4pt}\usekomavar{fromemail}\hspace{8pt}{\footnotesize\faMobile*}\hspace{4pt}\usekomavar{fromphone}} % Output the email address and phone number, if you want your fax number or website URL showing, add them here in a similar way
+}
+
+\setplength{firstfootvpos}{0.92\paperheight} % Vertical position of the footer on the first page
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	COVER LETTER CONTENT
+%----------------------------------------------------------------------------------------
+
+\begin{letter}{
+	% Name and address of the person to whom the letter is being sent
+	Atmospheric and Earth System Research \\
+        University of Helsinki \\
+	Fabianinkatu 33 \\
+        00014 Helsinki \\
+	Finland
+}
+
+\opening{INAR,}
+
+I am applying for the post of Postdoctoral Researcher at INAR. I have over a decade of experience at senior research level in high
+performance computing. This applied to magnetohydrodynamics and astrophysical
+problems, but requiring strong skills in coding, data analysis, international
+collaborations, academic publishing and review, grant applications and
+understanding of computing, systems and various platforms.
+
+Throughout my life I have had a keen interest in public policy including 
+preservation and improvement of the lived environment. My skills and experience in modelling fluid dynamics are readily applicable to dynamics relating to air quality, which would be a welcome opportunity. I am a co-owner of the international open source Pencil Code, so have strong experience in code development and 
+collaborative techniques. I am part time Assistant Professor at Nordita in Stockholm University, but my fixed term contract at Aalto ended in March, so I seek     full time employment.
+My native language is English, but I have settled with my Finnish family in Helsinki so
+wish to continue my employment locally.
+
+
+Sincerely yours, \\
+\usekomavar{signature} % Automatically output the signature name defined at the start of the template
+
+%----------------------------------------------------------------------------------------
+
+\end{letter}
+
+\end{document}

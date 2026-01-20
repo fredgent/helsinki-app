@@ -1,0 +1,294 @@
+%%
+%%   THIS IS THE LaTeX CV TEMPLATE OF THE RESEARCH COUNCIL OF FINLAND.
+%%
+%%    THE STYLE AND HEADERS HAVE BEEN PRESET ACCORDING TO THE RESEARCH COUNCIL RULES.
+%%
+%% changes made to the template in spring 2024
+%% - removed obsolete package inputenc
+%% - removed old package lastpage (replaced by manual page counter)
+%%
+\documentclass[a4paper,12pt]{article}
+
+% Language support (including Nordic letters)
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+
+% Math support
+\usepackage[intlimits]{amsmath}
+\usepackage{amsthm}
+
+% Symbol support
+\usepackage{amssymb}
+\usepackage{eurosym}
+
+% Enabling pdf
+\usepackage[pdftex]{graphicx}
+\usepackage{xcolor}
+
+% Item list extras for reduced spacing between items
+\usepackage{enumitem}
+\setlist{nosep}
+
+% Hyperlink support (only for external hyperlinks)
+\usepackage[implicit=false]{hyperref}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue,
+}
+
+%% N.B. YOU MAY ALSO ADD YOUR OWN LaTeX PACKAGES HERE. NOTE THAT THE PACKAGES CANNOT BE IN CONFLICT WITH OR OVERRUN THE TEMPLATE SETTINGS SET BY THE RESEARCH COUNCIL OF FINLAND.
+
+%-----------------------------------------------------
+% ACADEMY SETTINGS: DO NOT ALTER THESE SETTINGS!
+%-----------------------------------------------------
+
+% Instruction text definition.
+\newcommand{\instructions}[1]{\textcolor{gray}{#1}}
+
+% ONLY CALIBRI/CARLITO ARE ALLOWED AS FONT, FONT SIZE 12 PT DEFINED ABOVE. The font is used to ensure equal settings between LaTeX and Word templates.
+% Find the font package here: https://www.ctan.org/tex-archive/fonts/carlito
+\usepackage[sfdefault]{biolinum}
+
+% LINE SPACING 1 SUPPORT AND SET SPACE
+\usepackage{setspace}
+\singlespacing
+
+% PAGE MARGIN SUPPORT AND SET PAGE MARGINS 20 MM
+\usepackage[left=20mm, top=20mm, bottom=20mm, right=20mm]{geometry}
+
+% SETTING SPACING FOR SECTION, SUBSECTION AND PARAGRAPH
+\usepackage{titlesec}
+\titleformat*{\section}{\bfseries}
+\titleformat*{\subsection}{\bfseries}
+\titlespacing{\section}{0 cm}{6pt}{0pt}
+\titlespacing{\subsection}{0 cm}{6pt}{0pt}
+\setlength{\parskip}{6pt}
+
+% ALIGNING TEXT TO LEFT
+\raggedright
+
+% SETS PAGE NUMBERS AND HEADER
+\usepackage{fancyhdr}
+\pagestyle{fancyplain}
+\fancyfoot{}
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\rhead{\fancyplain{}{\thepage}({\pageref{lastpage}}) }
+
+%-----------------------------------------------------
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+%
+%% GENERAL INFORMATION REGARDING THE STRUCTURE OF CV.
+%% Please compile before starting for the instructions to be visible in the pdf file.
+%% The instructions environments should be deleted when preparing your text.
+%
+%\instructions{
+%\textbf{\Large{CV guidelines}} \\ \vspace{10pt}
+%%
+%The CV is submitted as a PDF appendix on the CV tab in the online services. Name the attachment file as follows: \textbf{cv\_RCFyear\_yoursurname.pdf} \vspace{6pt}\\
+%%
+%The Research Council of Finland’s CV template is based on the \href{https://tenk.fi/en/advice-and-materials/template-researchers-curriculum-vitae}{Researcher’s Curriculum Vitae Template} compiled by the Finnish National Board on Research Integrity. The Board’s template was updated on 18 March 2020. The Research Council is also committed to following the \href{https://tenk.fi/en/research-misconduct/responsible-conduct-research-rcr}{Board’s guidelines on the responsible conduct of research} and \href{https://edition.fi/tsv/catalog/book/170}{recommendation for responsible researcher evaluation}. Do not give journal rankings, journal impact factors or citation metrics (e.g. h-index) on your CV.
+%%
+%\begin{itemize}
+%    \item The document may be no longer than 3 pages.
+%    \item The paper size is A4.
+%    \item The font is Calibri/Carlito 12 pt.
+%    \item The line spacing is 1.
+%    \item The margins are 20 mm.
+%    \item The text is left-aligned.
+%    \item Do not use paragraph indents.
+%    \item Use a single-column layout when writing the text.
+%    \item Do not include photos or figures on your CV.
+%    \item The maximum size of the PDF appendix is 50 MB.
+%\end{itemize}
+%%
+%\textbf{Write the CV on this template}. Include in the CV the headings that are necessary in terms of the call type, the review and your personal career development. The subsections presented under the headings are included mainly for illustrative purposes.\vspace{6pt}\\
+%Write the CV \textbf{in English}; the applications are reviewed by international experts. \\ \vspace{6 pt}
+%%
+%See the \href{https://www.aka.fi/en/online-services/}{How-to guides for the online services} on our website for the technical instructions. \vspace{6pt}\\
+%%
+%\textbf{Delete this instructions environment when preparing your text.}
+%\noindent\rule[0.5ex]{\linewidth}{1pt}
+%}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section*{Personal details and date of CV}
+
+
+		Gent,	 Frederick Gent \href{https://orcid.org/0000-0002-1331-2260}{\includegraphics[scale=0.5]{orcid_16x16.jpeg}}
+
+      		 \today
+
+\section*{Degrees}
+
+
+	\begin{itemize}
+	      \item 16.11.12 PhD, Applied Mathematics, Newcastle University,
+UK, Telephone: +44 (0)191 208 6000.
+	      \item 12.07.08 MMath, First Class (Hons), Mathematics and
+Statistics, Newcastle University, UK.
+	\end{itemize}
+
+\section*{Current employment}
+
+01.11.23 -- 31.12.28 Assistant Professor, Nordita, Stockholm University, Sweden. (50\% FTE).
+
+\section*{Previous work experience}
+
+	\begin{itemize}
+\item 01.04.20 -- 31.03.25 Research Fellow, Department of Computer Science, Aalto University, Espoo. (50\% FTE from 01.11.23)
+		\item 01.04.15 -- 31.03.20 Post Doctoral Research Associate, Dept. CS, Aalto University, Espoo.
+        \item 01.11.12 -- 31.03.15 Post Doctoral Research Associate, School of Mathematics \& Statistics, Sheffield University, UK.
+        \item 01.10.08 -- 31.07.12 Teaching Assistant \& part time lecturer, Newcastle University, UK. (casual hours)
+        \item 01.05.01 -- 31.03.12 Driving Instructor, Tyneside, UK Driving Standards Agency, self-employed.
+       \item 16.01.88 -- 31.03.01 Retail manager, Northern Electric Ltd., Newcastle, UK.
+	\end{itemize}
+
+%\section*{Career breaks}
+
+\section*{Research funding and grants}
+
+\begin{itemize}
+    \item 01.01.23 -- 31.12.28, Vetenskapsrådet, Sweden, SEK 3\,685\,000 grant, collaborator, PI Lars Mattsson, Nordita
+    \item 01.02.22 -- 31.07.22, Ministry of Education and Culture AI-Plasma physics pilot \euro26 000, PI
+    \item 04.19, Federation of FLS \euro8 000 grant, Axel\,Brandenburg
+      60th\,Birthday Symposium, host with Dr.\,M.\,Rheinhardt,
+        Tuusula 1 -- 5 April 2019
+    \item 01.01.17 -- 31.12.19, AoF ReSoLVE CoE named RA and contributing author with PI Prof. Kalevi Mursula (Oulu University) and Aalto PI
+          Maarit Korpi-Lagg
+    \item 01.04.15 -- 31.03.18, UK STFC Consolidated Grant: multiple flux tube modelling (sub package),
+          Apr 2015, \textsterling120 000,
+          named RA and primary author with PI Prof. R. von F\'ay-Siebenburgen,
+           CoI Dr. V. Fedun (SP$2$RC, Sheffield)
+\end{itemize}
+
+\section*{Research output}
+
+\begin{itemize}
+    \item Owner and developer of the CPU-based Pencil-Code (Pencil Code Collaboration, Brandenburg, A., Johansen, A., et al. 2021, The Journal of Open Source Software, 6, 2807,
+\href{http://doi.org/10.21105/joss.02807}{doi: 10.21105/joss.02807}) opensource pde solver, and
+postprocessing Python based tools
+    \item Coupling the Pencil-Code with GPU acceleration via Astaroth \href{https://bitbucket.org/jpekkila/astaroth/src/master/}{https://bitbucket.org/jpekkila/astaroth/src/master/} and \href{https://github.com/pencil-code/pencil-code/tree/gputestv6}{https://github.com/pencil-code/pencil-code/tree/gputestv6}
+\end{itemize}
+
+
+
+\section*{Research supervision and leadership experience}
+
+\begin{itemize}
+    \item April, 2015 -- present, PhD Thesis Advisor, Aalto Department of Computer Science, 3 students, (2 defended)
+    \item November, 2015 -- present, PhD Thesis Advisor, Newcastle University School of Mathematics, 5 students (3 defended)
+    \item 2025 -- present, MSc Supervisor, NISER, India, 1 student
+    \item 2024 -- present, MSc Supervisor, Nordita, 3 students (1 passed)
+    \item 2019 -- present, BSc Project Supervisor, 5 Aalto students
+    \item 2018 -- 2019, MSc Supervisor, Aalto CS, 1 student (Grade 5)
+\end{itemize}
+
+
+\section*{Teaching merits}
+\begin{itemize}
+    \item Spring 2023, Doctoral supervision (5 ECTS credits)
+    \item Autumn 2022, A! Peda Intro 53 (5 ECTS credits)
+    \item 2013 -- 2015, Lecture \& course design, Computational Engineering Mathematics, University of Sheffield, 3rd year 20 credits
+    \item 2012, Lecture, Statistics for Marine Engineers, University of Newcastle, 1st year 5 credits
+    \item August 2009 Periodic test of continued teaching performance (Driving Standards Agency) Grade 6
+    \item August 2001 Part III Test of ability to teach (Driving Standards Agency) Grade 5 (of 6)
+\end{itemize}
+
+
+\section*{Awards and honours}
+
+\begin{itemize}
+    \item 2008, MMath prize for best 4th year project, University of Newcastle
+    \item 2011, prize for best student talk, UKMHD Conference, Leeds
+\end{itemize}
+
+\section*{Other key academic merits, such as}
+
+
+\begin{itemize}
+    \item    2018 -- present,     Newcastle University Visiting Researcher
+    \item Organising events
+    \begin{itemize}
+        \item April 3 -- 28, 2024, Organising Committee, Nordita Scientific Programme, \href{https://indico.fysik.su.se/event/7914/}{Towards a Comprehensive Model of the Galactic Magnetic Field}
+        \item August 2022, Host, Hybrid international workshop: Plasma physics meets AI, Aalto University
+        \item   April 2021, Co-host, Online mini-workshop: Supernovae and interstellar dust, NORDITA
+        \item     August 2019, Local Organiser,
+        \item April 2019,  Local Organiser,
+             Axel Brandenburg 60th Birthday Symposium, Tuusula, Finland
+                      \href{https://wiki.aalto.fi/display/AB6BS/Welcome}{https://wiki.aalto.fi/display/AB6BS/Welcome}
+        \item     December 2019, Workshop facilitator,
+             Python for Pencil Code, MPS, G\"ottingen, Germany
+             15th Pencil Code Users Meeting, Aalto, Finland
+        \item     August 2015 -- March 2018, Convenor,
+             CS-Forum guest speaker series, Aalto CS, Finland
+        \item      July 2014, Co-chair NAM2014 UKSP, "Observation and Modelling of the Dynamic Interface Region", UK.
+    \end{itemize}
+    \item 2021 -- 2022, Scientific Coordinator "Plasma Physics Models meet AI" Aalto -- Helsinki -- Michigan Interest Group
+         2014 -- 2024, Contributor,
+         10th -- 21st Pencil Code Users Meetings, Spain, Germany, UK, Austria \& Switzerland
+    \item     2018 -- 2020, Guest editor, Pencil Code special edition, Geophysical and Astrophysical
+        Fluid     Dynamics
+    %\item Memberships
+    	\item Referee for MNRAS, GApFD, ApJ \& A\&A scientific publications
+    \item Invited talks
+    \begin{itemize}
+        \item November 24, 2020, \href{https://indico.fysik.su.se/event/7199/}{NORDITA Virtual
+         Nordic Dynamo Seminar:}{ Small-Scale Dynamo in Supernova-Driven Interstellar Turbulence}
+        \item February 19, 2019, \href{http://fagent.wdfiles.com/local--files/presentations/epcc19.pdf}{EPCC, Edinburgh, UK: How to make a galaxy in a box - supernova driven turbulence}
+        \item April 5, 2017,  \href{http://fagent.wdfiles.com/local--files/presentations/aip17.pdf}%
+              {Leibniz Institute for Astrophysics Potsdam, Germany:}{ Supernova driven turbulence - Magnetic field and multiphase structure of the interstellar medium}
+        \item   February 1, 2017,    \href{http://fagent.wdfiles.com/local--files/presentations/nordita17.pdf}%
+              {NORDITA, Nordic Institiute for Theoretical Physics, Stockholm, Sweden:}{ Supernova driven turbulence - Magnetic field and multiphase structure of the interstellar medium}
+        \item   April 24, 2014,     \href{http://fagent.wdfiles.com/local--files/presentations/iucaa14.pdf}%
+              {Indian Institute of Astrophysics, Bangalore, India:}{ Supernova driven turbulence: the galactic dynamo and identifying the mean field}{ in the multi-phase interstellar medium}
+        \item   April 16, 2014,     \href{http://fagent.wdfiles.com/local--files/presentations/iucaa14.pdf}%
+              {Indian Institute for Science Education and Research, Pune, India:}{ Supernova driven turbulence: the galactic dynamo and identifying the mean field}{ in the multi-phase interstellar medium}
+        \item   April 11, 2014,    \href{http://fagent.wdfiles.com/local--files/presentations/aries.pdf}%
+              {Inter University Centre for Astronomy \& Astrophysics, Pune, India:}{ Multiple flux tube equilibrium in the lower solar atmosphere}
+        \item   21-February 21, 2013,    \href{http://fagent.wdfiles.com/local--files/presentations/glasgow.pdf}%
+              {Applied seminar, School of Mathematics \& Statistics, Glasgow
+               University, Glasgow, Scotland:}{ Supernova driven turbulence: the
+               multi-phase structure, magnetic field and dynamo}
+        \item   July 10, 2012,     \href{http://fagent.wdfiles.com/local--files/presentations/iucaa.pdf}%
+              {Inter University Centre for Astronomy \& Astrophysics, Pune, India:}{ Supernova driven turbulence: multi-phase structure and identifying the mean field}
+        \item  June 5, 2012,    \href{http://fagent.wdfiles.com/local--files/presentations/radboud.pdf}
+              {Department of Astronomy, Radboud University, Nijmegen, Netherlands:}{ Multiphase structure and identifying the mean field in the interstellar medium}
+    \end{itemize}
+    \begin{itemize}
+        \item     2017 -- present, Member \href{http://www.fyysikkoseura.fi/english.html}{The Finnish Physical Society}
+        \item      2008 -- 2024, Member \href{http://www.ima.org.uk/index.htm}{The Institute of Mathematics and its Applications}
+        \item     2014 -- 2023, Member \href{https://eps.site-ym.com/}{The European Physical Society}
+        \item     2010 -- 2023, Fellow \href{http://www.ras.org.uk/}{The Royal Astronomical Society}
+        \item     2009 -- 2023, Member \href{http://www.iop.org/}{The Institute of Physics}
+        \item     October 2015,  Co-chair 4th ReSoLVE Science Meeting, Finland
+    \end{itemize}
+\end{itemize}
+
+\section*{Scientific and societal impact}
+
+	\begin{itemize}
+\item          2021 -- 2024, \href{https://www.aalto.fi/en/news/shaking-up-tech-welcomes-high-school-students-to-campuses-in-january}{Shaking up Tech} events each October to promote science careers to girls.
+\item     May 2019 \& Apr 2021, Virtual Lesson in astronomy, Tutkija tavattavissa-vierailu, Espoo, Finland
+	\end{itemize}
+
+%\section*{Other}
+%
+%	\instructions{\vspace{-20pt}
+%	\begin{itemize}
+%		\item Other positions and commitments of relevance to the purpose of the CV (e.g. work in companies or organisations)
+%      		\item Other societal merits and honours
+%        	\item Other expertise of relevance to the purpose of the CV
+%	\end{itemize}
+%	Delete this instructions environment when preparing your CV. \\ \vspace{6pt}
+%	}
+%
+%Write your text here ...
+%
+%%% Page counter for header
+\label{lastpage}
+
+\end{document}

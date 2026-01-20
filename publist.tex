@@ -1,0 +1,31 @@
+\documentclass[12pt,DIV=16,parskip=half]{scrartcl}
+\usepackage[sfdefault,extralight]{FiraSans}
+\usepackage[T1]{fontenc}
+\input{template/header}
+\input{content/00_meta}
+
+\begin{document}
+\subsection*{Publication list}
+%\cite{KMG24,KMG21}
+%\cite{GMK24,Gent:2013b,Pencil-JOSS}
+%\cite{Gent:2013a,Gent:2012}
+%\cite{Mattsson18a,GMKS22}\cite{NatAs23}
+%\cite{EGSFB17a,GMKSH20,HSSFG17,KGVS18,GMKS21,VGJK18,KLMLG24,Whitworth24}
+%\cite{GKW17,BCG20,GFME13,SFGVE18,GFE14,HSSFG18,KGOKB18,GSFE19,EGSFB19}
+%\cite{2012SSRv,Qazi24,Th23a,Th23b,W21}
+%\cite{GMKTR25,QSTG25,Qazi25}
+%\bibliography{refs,refsnew}% common bib file
+\begingroup
+\renewcommand{\section}[2]{}%
+\input{publist.bbl}
+\endgroup
+\subsection*{Referees}
+Maarit Korpi-Lagg \quad (Associate Professor)\quad\quad
+\href{mailto:maarit.korpi-lagg@aalto.fi}{maarit.korpi-lagg@aalto.fi}\\
+{\bfseries Aalto University}\\ Department of Computer Science Konemiehentie 2 02150 Espoo Finland\\
++358504301059\\ 
+
+Mordecai-Mark Mac Low\quad  (Curator and Professor)\quad\quad   \href{mailto:mordecai@amnh.org}{mordecai@amnh.org}\\
+{\bfseries American Museum of Natural History} \\ Department of Astrophysics 200 Central Park West
+New York, NY 10024-5102 \\+12124963443
+\end{document}

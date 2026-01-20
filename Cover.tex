@@ -1,0 +1,149 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Stefano Cover Letter
+% LaTeX Template
+% Version 2.0 (February 14, 2023)
+%
+% This template originates from:
+% https://www.LaTeXTemplates.com
+%
+% Authors:
+% Vel (vel@latextemplates.com)
+% Stefano (https://www.kindoblue.nl)
+%
+% License:
+% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[
+	%letterpaper, % Uncomment for US letter paper size
+	parskip=half, % Vertical whitespace between paragraphs
+	%foldmarks=hp, % Uncomment to remove fold marks on the left side of the first page
+	enlargefirstpage=true, % Allow more text on the first page
+]{scrlttr2} % Use the KOMA-Script letter class
+
+\usepackage{fontsize} % Allows changing the default font size to an arbitrary value
+\usepackage{graphicx} % Allows changing the default font size to an arbitrary value
+\changefontsize[17pt]{12.5pt} % Change the default font size and baselineskip
+\usepackage{anyfontsize} % Allows font sizes at arbitrary values
+
+\setlength{\parindent}{0pt} % Paragraph indentation
+
+%\pagestyle{empty} % Uncomment this for no footer on the second and onwards pages
+
+%----------------------------------------------------------------------------------------
+%	FONTS
+%----------------------------------------------------------------------------------------
+
+\usepackage[utf8]{inputenc} % Required for inputting international characters
+\usepackage[T1]{fontenc} % Output font encoding for international characters
+
+\usepackage{ebgaramond} % Use the EB Garamond font as the main serif font
+\usepackage{lato} % Use the Lato font as the sans font
+
+\usepackage[letterspace=50]{microtype} % Required for changing letter spacing
+
+\usepackage{fontawesome5} % Allows the use of Font Awesome icons
+
+%----------------------------------------------------------------------------------------
+%	COVER LETTER INFORMATION
+%----------------------------------------------------------------------------------------
+
+\setkomavar{fromname}{Dr. Frederick A. Gent} % Your name
+\setkomavar{signature}{Dr. Frederick A. Gent} % Your name as you want it to appear in the signature
+
+\newkomavar{subtitle}\setkomavar{subtitle}{} % Set the subtitle line for the first page header, leave empty for no subtitle
+
+\setkomavar{fromaddress}{Gustav Pauligin katu 14 G17\\ Helsinki 00990} % Your address or location
+\setkomavar{fromphone}{+358 41 3122 436} % Your phone number
+\setkomavar{fromemail}{fred.gent.ncl@gmail.com} % Your email address
+
+\setkomavar{place}{} % A city or country that's output before the date automatically, add your location here if you want this
+\setkomavar{date}{\today} % Date output above the letter, use \today for today's date or leave this empty for no date
+
+\setkomavar{subject}{Application letter for Postdoctoral Researcher, Statistical modelling the Evolution of Sex-Specific Differences in Life History and Immunity} % Bold text above the letter specifying what it's for, useful for specifying the job you are applying for. Leave this empty for no subject.
+
+% These are not used in this document, uncomment them if you would like to use them and output their values with e.g.: \usekomavar{fromurl}
+%\setkomavar{fromfax}{+1 (123) 456 7890} % Your fax number
+%\setkomavar{fromurl}{https://www.LaTeXTemplates.com} % Your personal website
+
+%------------------------------------------------
+
+\setkomavar{firsthead}{ % Style the first page header
+	\centering\scshape % Text position and styling
+	{\huge\textls{\usekomavar{fromname}}}\\[4pt] % Your name
+	{\large\usekomavar{subtitle}} % Subtitle
+}
+
+\setplength{firstheadvpos}{0.045\paperheight} % Vertical position of the header on the first page
+
+%------------------------------------------------
+
+\setkomavar{firstfoot}{ % Style the first page footer
+	\centering\scshape\lsstyle% Text position and styling
+	{\renewcommand{\\}{~{\large\textperiodcentered}~}\usekomavar{fromaddress}}\\ % Output the from address where separate lines are replaced with bullet points
+	{\small{\footnotesize\faEnvelope}\hspace{4pt}\usekomavar{fromemail}\hspace{8pt}{\footnotesize\faMobile*}\hspace{4pt}\usekomavar{fromphone}} % Output the email address and phone number, if you want your fax number or website URL showing, add them here in a similar way
+}
+
+\setplength{firstfootvpos}{0.92\paperheight} % Vertical position of the footer on the first page
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	COVER LETTER CONTENT
+%----------------------------------------------------------------------------------------
+
+\begin{letter}{
+	% Name and address of the person to whom the letter is being sent
+	Department of Mathematics and Statistics \\
+        University of Helsinki \\
+	Exactum Pietari Kalmin katu 5 \\
+        00560 Helsinki \\
+	Finland
+}
+
+\opening{Dr. Elina Numminen,}
+
+Following earlier careers in electicity retail and driver training as a mature
+student I completed my undergradute degree in Mathematics and Statistics,
+followed by my PhD at Newcastle University.  I have since worked at Sheffield
+University and for a decade at Aalto University as a PDRA and then Research
+Fellow, where I remain a visiting researcher after my final grant ended in
+March 2025. I have been employed 50\% at Nordita since November 2023, under a
+Swedish Research Council project, working remotely from Helsinki.
+
+My expertise is in computational astrophysics, which supports handling of large
+heterogeneous data as well as application of multiple statistical techniques of
+analysis. I have taught statistical methods to bachelor students and am
+familiar with Bayesian and frequentist approaches, and have the experience and
+modelling comprehension to adapt to the more complex data requirements of your
+project. Although coming from an alternative discipline, I have a strong
+publication record, active international collaborations in the USA, UK, Sweden
+and Belgium, experience of supervision, reporting and writing at this level 
+that would strengthen and support the project. 
+
+I have worked on collaborations with computer scientists at Aalto and Helsinki
+applying machine learning techniques to our astrophysical data as well as the
+numerical schemes, such as seaking subgrid-scale models semi-analytically and
+direct predictive learning. I am familiar with the theory underpinning these
+algorithms, their applications and discussions on how to evaluate their
+results. I shall enthusiastically apply myself to a  new challenge in a project which directly offers tangible benefits to social welfare and studying 
+data of quite different characteristics and relationships. I am a native English speaker and have permanent residence in Finland. 
+
+
+Sincerely yours, \\
+\includegraphics{Signature.png}
+
+\usekomavar{signature} % Automatically output the signature name defined at the start of the template
+
+%----------------------------------------------------------------------------------------
+
+\end{letter}
+
+\end{document}
